@@ -1,0 +1,21 @@
+# Environment files — never commit secrets
+server/.env
+client/.env
+client/.env.local
+.env
+
+# Python
+server/venv/
+server/__pycache__/
+server/**/__pycache__/
+server/**/*.pyc
+server/.pytest_cache/
+
+# Node
+client/node_modules/
+client/dist/
+client/.vite/
+
+# OS
+.DS_Store
+Thumbs.db

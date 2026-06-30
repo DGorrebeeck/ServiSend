@@ -1,0 +1,246 @@
+export type Lang = "en" | "es";
+
+const translations = {
+  en: {
+    // Nav
+    nav_home: "Home",
+    nav_jobs: "Jobs",
+    nav_customers: "Customers",
+    nav_clients: "Clients",
+    nav_team: "Team",
+    nav_website: "Website",
+    nav_settings: "Settings",
+    nav_signout: "Sign Out",
+
+    // Home
+    home_title: "Today's Overview",
+    home_jobs_today: "Today's Jobs",
+    home_recent_messages: "Recent Messages",
+    home_stats_jobs_month: "Jobs This Month",
+    home_stats_messages: "Messages Sent",
+    home_no_jobs: "No jobs scheduled for today.",
+    home_no_messages: "No recent messages.",
+
+    // Jobs
+    jobs_title: "Jobs",
+    jobs_new: "New Job",
+    jobs_filter_all: "All",
+    jobs_filter_quoted: "Quoted",
+    jobs_filter_scheduled: "Scheduled",
+    jobs_filter_in_progress: "In Progress",
+    jobs_filter_completed: "Completed",
+    jobs_filter_cancelled: "Cancelled",
+    jobs_no_results: "No jobs found.",
+    jobs_status_quoted: "Quoted",
+    jobs_status_scheduled: "Scheduled",
+    jobs_status_in_progress: "In Progress",
+    jobs_status_completed: "Completed",
+    jobs_status_cancelled: "Cancelled",
+    jobs_update_status: "Update Status",
+    jobs_notes: "Notes",
+    jobs_scheduled: "Scheduled for",
+    jobs_customer: "Customer",
+
+    // Customers
+    customers_title: "Customers",
+    customers_new: "Add Customer",
+    customers_search: "Search by name or phone…",
+    customers_no_results: "No customers found.",
+    customers_job_history: "Job History",
+    customers_phone: "Phone",
+    customers_email: "Email",
+    customers_language: "Language",
+    customers_added: "Added",
+
+    // Team
+    team_title: "Team",
+    team_invite: "Invite Employee",
+    team_invite_email: "Email address",
+    team_invite_send: "Send Invite",
+    team_seats: "Seats",
+    team_role_owner: "Owner",
+    team_role_admin: "Admin",
+    team_role_tech: "Technician",
+    team_joined: "Joined",
+    team_pending: "Invite pending",
+
+    // Website
+    website_title: "Website Editor",
+    website_save: "Save Changes",
+    website_saved: "Saved!",
+    website_preview: "Preview",
+    website_business_name: "Business Name",
+    website_tagline: "Tagline",
+    website_phone: "Phone",
+    website_email: "Email",
+    website_address: "Address",
+    website_about: "About Section",
+    website_services: "Services",
+    website_add_service: "Add Service",
+    website_service_name: "Service Name",
+    website_service_description: "Description",
+    website_color: "Primary Color",
+    website_logo_url: "Logo URL",
+
+    // Settings
+    settings_title: "Settings",
+    settings_language: "Interface Language",
+    settings_business_info: "Business Info",
+    settings_working_hours: "Working Hours",
+    settings_automation: "Automation",
+    settings_billing: "Billing",
+    settings_plan: "Current Plan",
+    settings_portal: "Manage Billing",
+    settings_auto_quote: "Quote Follow-up Messages",
+    settings_auto_review: "Review Request Messages",
+    settings_auto_reminder: "Appointment Reminders",
+    settings_save: "Save",
+    settings_saved: "Saved!",
+    settings_hours_open: "Open",
+    settings_hours_closed: "Closed",
+
+    // Contact form (public site)
+    contact_name: "Your Name",
+    contact_phone: "Phone Number",
+    contact_email: "Email (optional)",
+    contact_message: "Describe the work you need",
+    contact_language: "Preferred language",
+    contact_submit: "Request a Free Quote",
+    contact_success: "Thanks! We'll be in touch shortly.",
+    contact_language_en: "English",
+    contact_language_es: "Spanish",
+
+    // Common
+    save: "Save",
+    cancel: "Cancel",
+    close: "Close",
+    loading: "Loading…",
+    error: "Something went wrong.",
+    required: "Required",
+  },
+  es: {
+    // Nav
+    nav_home: "Inicio",
+    nav_jobs: "Trabajos",
+    nav_customers: "Clientes",
+    nav_clients: "Clientes",
+    nav_team: "Equipo",
+    nav_website: "Sitio Web",
+    nav_settings: "Configuración",
+    nav_signout: "Salir",
+
+    // Home
+    home_title: "Resumen del Día",
+    home_jobs_today: "Trabajos de Hoy",
+    home_recent_messages: "Mensajes Recientes",
+    home_stats_jobs_month: "Trabajos Este Mes",
+    home_stats_messages: "Mensajes Enviados",
+    home_no_jobs: "No hay trabajos programados para hoy.",
+    home_no_messages: "No hay mensajes recientes.",
+
+    // Jobs
+    jobs_title: "Trabajos",
+    jobs_new: "Nuevo Trabajo",
+    jobs_filter_all: "Todos",
+    jobs_filter_quoted: "Cotizados",
+    jobs_filter_scheduled: "Programados",
+    jobs_filter_in_progress: "En Progreso",
+    jobs_filter_completed: "Completados",
+    jobs_filter_cancelled: "Cancelados",
+    jobs_no_results: "No se encontraron trabajos.",
+    jobs_status_quoted: "Cotizado",
+    jobs_status_scheduled: "Programado",
+    jobs_status_in_progress: "En Progreso",
+    jobs_status_completed: "Completado",
+    jobs_status_cancelled: "Cancelado",
+    jobs_update_status: "Actualizar Estado",
+    jobs_notes: "Notas",
+    jobs_scheduled: "Programado para",
+    jobs_customer: "Cliente",
+
+    // Customers
+    customers_title: "Clientes",
+    customers_new: "Agregar Cliente",
+    customers_search: "Buscar por nombre o teléfono…",
+    customers_no_results: "No se encontraron clientes.",
+    customers_job_history: "Historial de Trabajos",
+    customers_phone: "Teléfono",
+    customers_email: "Correo",
+    customers_language: "Idioma",
+    customers_added: "Agregado",
+
+    // Team
+    team_title: "Equipo",
+    team_invite: "Invitar Empleado",
+    team_invite_email: "Correo electrónico",
+    team_invite_send: "Enviar Invitación",
+    team_seats: "Asientos",
+    team_role_owner: "Dueño",
+    team_role_admin: "Administrador",
+    team_role_tech: "Técnico",
+    team_joined: "Se unió",
+    team_pending: "Invitación pendiente",
+
+    // Website
+    website_title: "Editor de Sitio Web",
+    website_save: "Guardar Cambios",
+    website_saved: "¡Guardado!",
+    website_preview: "Vista Previa",
+    website_business_name: "Nombre del Negocio",
+    website_tagline: "Eslogan",
+    website_phone: "Teléfono",
+    website_email: "Correo",
+    website_address: "Dirección",
+    website_about: "Sección Acerca De",
+    website_services: "Servicios",
+    website_add_service: "Agregar Servicio",
+    website_service_name: "Nombre del Servicio",
+    website_service_description: "Descripción",
+    website_color: "Color Principal",
+    website_logo_url: "URL del Logo",
+
+    // Settings
+    settings_title: "Configuración",
+    settings_language: "Idioma de la Interfaz",
+    settings_business_info: "Información del Negocio",
+    settings_working_hours: "Horario de Trabajo",
+    settings_automation: "Automatización",
+    settings_billing: "Facturación",
+    settings_plan: "Plan Actual",
+    settings_portal: "Gestionar Facturación",
+    settings_auto_quote: "Mensajes de Seguimiento de Cotización",
+    settings_auto_review: "Mensajes de Solicitud de Reseña",
+    settings_auto_reminder: "Recordatorios de Cita",
+    settings_save: "Guardar",
+    settings_saved: "¡Guardado!",
+    settings_hours_open: "Abierto",
+    settings_hours_closed: "Cerrado",
+
+    // Contact form (public site)
+    contact_name: "Tu Nombre",
+    contact_phone: "Número de Teléfono",
+    contact_email: "Correo (opcional)",
+    contact_message: "Describe el trabajo que necesitas",
+    contact_language: "Idioma preferido",
+    contact_submit: "Solicitar Cotización Gratis",
+    contact_success: "¡Gracias! Nos pondremos en contacto pronto.",
+    contact_language_en: "Inglés",
+    contact_language_es: "Español",
+
+    // Common
+    save: "Guardar",
+    cancel: "Cancelar",
+    close: "Cerrar",
+    loading: "Cargando…",
+    error: "Algo salió mal.",
+    required: "Requerido",
+  },
+} as const;
+
+export type TranslationKey = keyof typeof translations.en;
+
+export function t(lang: Lang, key: TranslationKey): string {
+  return translations[lang][key] ?? translations.en[key] ?? key;
+}
+
+export { translations };

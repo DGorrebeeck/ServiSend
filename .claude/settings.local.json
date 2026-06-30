@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\Gorre\\\\Documents\\\\Claude\\\\servisend\" -Recurse | Where-Object { !$_.PSIsContainer } | Select-Object -ExpandProperty FullName | ForEach-Object { $_.Replace\\(\"C:\\\\Users\\\\Gorre\\\\Documents\\\\Claude\\\\servisend\\\\\", \"\"\\) } | Sort-Object)"
+    ]
+  }
+}
